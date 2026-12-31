@@ -2,15 +2,15 @@ document.addEventListener('DOMContentLoaded', function () {
     const navigationData = [
         { url: 'https://zkobserver.site/', icon: '🔍', text: 'Web3观察', desc: '区块链网空观察与研究。', size: 'card--l', label: '访问Web3观察网站' },
         { url: 'https://game.ok9981.com', icon: '🎮', text: '小游戏', desc: '致敬经典的小游乐场。', size: 'card--m', label: '访问小游戏平台' },
-        { url: 'https://www.ok9981.com/name/', icon: '✨', text: '取名', desc: '快速生成好名字。', size: 'card--s', label: '访问取名工具' },
+        { url: 'https://name.ok9981.com/', icon: '✨', text: '取名', desc: '快速生成好名字。', size: 'card--s', label: '访问取名工具' },
         { url: '/nameSelector/', icon: '🪪', text: 'nameSelector', desc: '按姓氏与音调筛选宝宝单字名。', size: 'card--m', label: '访问 nameSelector' },
         { url: '/gua/', icon: '☯️', text: '变卦', desc: '六十四卦与变卦演算。', size: 'card--m', label: '访问 变卦（CyberGua）' },
         { url: 'https://www.better4brain.com/', icon: '🧠', text: 'Neuro Grid', desc: '舒尔特方格专注训练。', size: 'card--m', label: '访问 Neuro Grid（舒尔特训练）' },
         { url: '/codecraft/', icon: '🏗️', text: '小白建站', desc: '从 0 到 1 搭建网站。', size: 'card--m', label: '访问小白建站' },
-        { url: 'http://indiestarter.space/', icon: '🔧', text: '建站工具', desc: '精选建站与运营工具集合。', size: 'card--l', label: '访问建站工具' },
-        { url: 'https://iconcut.vercel.app/', icon: '🎨', text: '图标生成', desc: '一键生成 App / Web 图标。', size: 'card--m', label: '访问图标生成工具' },
-        { url: 'https://www.meirizixun.site/', icon: '📰', text: '每日资讯简报', desc: '每天 3 分钟了解热点。', size: 'card--m', label: '访问每日资讯简报' },
-        { url: 'https://ipassword-ochre.vercel.app/', icon: '🔑', text: 'iPassword', desc: '生成与管理高强度密码。', size: 'card--s', label: '访问 iPassword' },
+        { url: 'https://indie.ok9981.com/', icon: '🔧', text: '建站工具', desc: '精选建站与运营工具集合。', size: 'card--l', label: '访问建站工具' },
+        { url: 'https://icon.ok9981.com/', icon: '🎨', text: '图标生成', desc: '一键生成 App / Web 图标。', size: 'card--m', label: '访问图标生成工具' },
+        { url: 'https://news.ok9981.com/', icon: '📰', text: '每日资讯简报', desc: '每天 3 分钟了解热点。', size: 'card--m', label: '访问每日资讯简报' },
+        { url: 'https://password.ok9981.com/', icon: '🔑', text: 'iPassword', desc: '生成与管理高强度密码。', size: 'card--s', label: '访问 iPassword' },
         { url: 'https://www.pentaprompt.com/', icon: '🤖', text: 'PentaPrompt', desc: 'Prompt 灵感与模板库。', size: 'card--m', label: '访问 PentaPrompt' },
         { url: 'https://huggingface.co/spaces/sinai2025/video-splitter', icon: '🎬', text: 'Video-splitter', desc: '视频切分与处理（Hugging Face Space）。', size: 'card--l', label: '访问 Video-splitter' }
     ];
