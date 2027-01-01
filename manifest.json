@@ -4,8 +4,8 @@
   "description": "智能导航入口，快速访问Web3观察、小游戏、取名工具等精选服务",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f0f1f",
-  "theme_color": "#9d4dff",
+  "background_color": "#fff8eb",
+  "theme_color": "#ff632c",
   "orientation": "portrait-primary",
   "icons": [
     {

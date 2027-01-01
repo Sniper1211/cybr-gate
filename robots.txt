@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://www.ok9981.com/sitemap.xml
 Sitemap: https://ok9981.com/name/sitemap.xml

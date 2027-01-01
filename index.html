@@ -1,84 +1,201 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Smart Portal - 智能导航入口，快速访问Web3观察、小游戏、取名工具等精选服务">
-    <meta name="keywords" content="智能导航,Web3,区块链观察,小游戏,取名工具,导航页面">
-    <meta name="author" content="Smart Portal">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Tools Directory | Smart Portal</title>
+  <meta name="description" content="Search Smart Portal for website builders, Chinese name tools, focus exercises and quick games. Open a tool in a new tab or browse by topic.">
+  <link rel="canonical" href="https://www.ok9981.com/">
+  <link rel="alternate" hreflang="en" href="https://www.ok9981.com/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.ok9981.com/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ok9981.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Online Tools Directory | Smart Portal">
+  <meta property="og:description" content="Search Smart Portal for website builders, Chinese name tools, focus exercises and quick games. Open a tool in a new tab or browse by topic.">
+  <meta property="og:url" content="https://www.ok9981.com/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Online Tools Directory | Smart Portal", "description": "Search Smart Portal for website builders, Chinese name tools, focus exercises and quick games. Open a tool in a new tab or browse by topic.", "url": "https://www.ok9981.com/", "inLanguage": "en"}</script>
+  <link rel="icon" href="/assets/icon-192.svg">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/home.css">
+  <script defer src="/js/script.js"></script>
+</head>
+<body class="home">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Smart Portal | 智能入口">
-    <meta property="og:description" content="智能导航入口，快速访问Web3观察、小游戏、取名工具等精选服务">
-    <meta property="og:url" content="https://www.ok9981.com">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary">
-    <meta property="twitter:title" content="Smart Portal | 智能入口">
-    <meta property="twitter:description" content="智能导航入口，快速访问Web3观察、小游戏、取名工具等精选服务">
-
-    <link rel="canonical" href="https://www.ok9981.com" />
-
-    <!-- Google Adsense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9245714228354292"
         crossorigin="anonymous"></script>
-
-    <title>Smart Portal | 智能入口</title>
-
-    <!-- PWA Manifest -->
-    <link rel="manifest" href="manifest.json">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0idXJsKCNncmFkaWVudDBfbGluZWFyXzFfMSkiLz4KPHBhdGggZD0iTTE2IDhDMTIuNjg2MyA4IDEwIDEwLjY4NjMgMTAgMTRWMThDMTAgMjEuMzEzNyAxMi42ODYzIDI0IDE2IDI0QzE5LjMxMzcgMjQgMjIgMjEuMzEzNyAyMiAxOFYxNEMyMiAxMC42ODYzIDE5LjMxMzcgOCAxNiA4WiIgZmlsbD0id2hpdGUiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ3JhZGllbnQwX2xpbmVhcl8xXzEiIHgxPSIwIiB5MT0iMCIgeDI9IjMyIiB5Mj0iMzIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzAwRkZGQyIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5RDRERkYiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K">
-
-    <!-- Preload critical resources -->
-    <link rel="preconnect" href="https://zkobserver.site">
-    <link rel="preconnect" href="https://game.ok9981.com">
-    <link rel="preconnect" href="https://name.ok9981.com">
-    <link rel="preconnect" href="https://name-selector-six.vercel.app">
-    <link rel="preconnect" href="https://thecodecraft.site">
-    <link rel="preconnect" href="https://indie.ok9981.com">
-    <link rel="preconnect" href="https://icon.ok9981.com">
-    <link rel="preconnect" href="https://news.ok9981.com">
-    <link rel="preconnect" href="https://password.ok9981.com">
-    <link rel="preconnect" href="https://www.pentaprompt.com">
-
-    <!-- External CSS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-
-<body>
-    <header class="topbar">
-        <div class="search-container">
-            <span class="search-icon" aria-hidden="true">🔍</span>
-            <input type="text" id="searchInput" placeholder="搜索工具..." aria-label="搜索工具">
-        </div>
-        <h1 class="logo">SmartPortal</h1>
-    </header>
-
-    <main>
-        <div class="grid-container" id="gridContainer" role="navigation" aria-label="主要导航">
-            <!-- Navigation items will be rendered by JavaScript -->
-        </div>
-
+  <div class="wrap">
+    <aside>
+      <div class="top"><a href="/" aria-label="Smart Portal"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21V11a10 10 0 0 1 20 0v10M7 21V11a5 5 0 0 1 10 0v10M12 11v10"/></svg><span>Smart Portal</span></b><small>OK9981.COM</small></a></div>
+      <nav class="filters" aria-label="Categories" hidden>
+        <button value="all" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+          <span>All</span><i>13</i>
+        </button>
+        <button value="life" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-7 9 7v11H3zM9 21v-7h6v7"/></svg>
+          <span>Life</span><i>4</i>
+        </button>
+        <button value="web" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 9h18M7 6.5h1"/></svg>
+          <span>Web</span><i>3</i>
+        </button>
+        <button value="create" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3l4 4-13 13-5 1zM14 6l4 4"/></svg>
+          <span>Create</span><i>2</i>
+        </button>
+        <button value="read" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 0-5-2-10 0zM12 6v14"/></svg>
+          <span>Read</span><i>2</i>
+        </button>
+        <button value="play" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14l3 13-6-3H8l-6 3zM6 11h4M8 9v4M15 12h.1M18 10h.1"/></svg>
+          <span>Play</span><i>2</i>
+        </button>
+        <button value="saved" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18l-8-5-8 5z"/></svg>
+          <span>Saved</span><i>0</i>
+        </button>
+      </nav>
+      <div class="rail-end">
+        <nav class="languages" aria-label="Language / 语言"><a lang="en" href="/">EN</a><a lang="zh-CN" href="/zh/">中文</a></nav>
+        <div class="stripe"></div>
+      </div>
+    </aside>
+    <main class="workspace">
+      <header class="hero">
+        <div><div class="eyebrow">TOOL FACTORY</div><h1>Toolbox!</h1></div>
+        <svg class="stamp" viewBox="0 0 100 100" aria-hidden="true"><path d="M97.0 50.0L85.3 57.0L93.4 68.0L79.9 70.0L83.2 83.2L70.0 79.9L68.0 93.4L57.0 85.3L50.0 97.0L43.0 85.3L32.0 93.4L30.0 79.9L16.8 83.2L20.1 70.0L6.6 68.0L14.7 57.0L3.0 50.0L14.7 43.0L6.6 32.0L20.1 30.0L16.8 16.8L30.0 20.1L32.0 6.6L43.0 14.7L50.0 3.0L57.0 14.7L68.0 6.6L70.0 20.1L83.2 16.8L79.9 30.0L93.4 32.0L85.3 43.0Z"/><path class="face" d="M40 35v8m18-8v8M32 53q16 28 36 0"/></svg>
+        <label class="find" id="search" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg>
+          <input type="search" aria-label="Search by name or task" placeholder="Search by name or task"><kbd>/</kbd>
+        </label>
+      </header>
+      <p id="offline" role="status" hidden>Offline. Links may need a connection.</p>
+      <p id="storage" role="status" hidden>Storage unavailable. Saved tools will reset on reload.</p>
+      <div class="ruler"><b data-all="All tools">All tools</b><span></span><output aria-live="polite">13</output></div>
+      <nav class="grid" aria-label="All tools">
+      <div class="tile s4" data-category="web">
+        <a class="card" href="https://icon.ok9981.com/?ref=ok9981.com" data-aliases="图标生成 一键生成 App / Web 图标。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 2 8l10 6 10-6zM2 12l10 6 10-6M2 16l10 6 10-6"/></svg></div>
+          <strong>IconCut</strong>
+          <span>Prepare icons for apps and websites in multiple sizes.</span>
+          <i aria-hidden="true">Web　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="web">
+        <a class="card" href="https://indie.ok9981.com/?ref=ok9981.com" data-aliases="建站工具 精选建站与运营工具集合。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16q2 0 2 2v10H2V9q0-2 2-2ZM8 7V4h8v3M2 12h20M9 11v3M15 11v3"/></svg></div>
+          <strong>Indie Starter</strong>
+          <span>Browse resources for launching and running a website.</span>
+          <i aria-hidden="true">Web　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="life">
+        <a class="card" href="https://name.ok9981.com/?ref=ok9981.com" data-aliases="取名 快速生成好名字。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3q0 8 8 9-8 1-8 9-1-8-8-9 8-1 8-9ZM19 2v6M16 5h6"/></svg></div>
+          <strong>Name Generator</strong>
+          <span>Get ideas for a new Chinese name.</span>
+          <i aria-hidden="true">Life　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="play">
+        <a class="card" href="https://www.better4brain.com/?ref=ok9981.com" data-aliases="Neuro Grid 舒尔特方格专注训练。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18"/></svg></div>
+          <strong>Neuro Grid</strong>
+          <span>Practice visual attention with a timed Schulte grid.</span>
+          <i aria-hidden="true">Play　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="create">
+        <a class="card" href="https://www.pentaprompt.com/?ref=ok9981.com" data-aliases="PentaPrompt Prompt 灵感与模板库。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13H9l-5 4v-4H3zM7 9l3 2-3 2M13 13h4"/></svg></div>
+          <strong>PentaPrompt</strong>
+          <span>Browse AI prompt examples and reusable templates.</span>
+          <i aria-hidden="true">Create　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="life">
+        <a class="card" href="https://password.ok9981.com/?ref=ok9981.com" data-aliases="iPassword 生成与管理高强度密码。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3a6 6 0 1 1-2 11L9 18H6v3H3v-5l7-7q0-5 5-6ZM17 7h.1"/></svg></div>
+          <strong>iPassword</strong>
+          <span>Generate and manage strong passwords.</span>
+          <i aria-hidden="true">Life　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s4" data-category="read">
+        <a class="card" href="https://zkobserver.site/?ref=ok9981.com" data-aliases="Web3观察 区块链网空观察与研究。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7z M3 7l9 5 9-5M12 12v10M8 5l9 5"/></svg></div>
+          <strong>Web3 Observer</strong>
+          <span>Read research on blockchains and the Web3 ecosystem.</span>
+          <i aria-hidden="true">Read　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s3" data-category="play">
+        <a class="card" href="https://game.ok9981.com?ref=ok9981.com" data-aliases="小游戏 致敬经典的小游乐场。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6h10q3 0 4 6l1 5q-1 5-6-1H8q-5 6-6 1l1-5q1-6 4-6ZM6 11h4M8 9v4M15 12h.1M18 10h.1"/></svg></div>
+          <strong>Arcade</strong>
+          <span>Play short browser games inspired by arcade classics.</span>
+          <i aria-hidden="true">Play　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s3" data-category="life">
+        <a class="card" href="/nameSelector/?ref=ok9981.com" data-aliases="nameSelector 按姓氏与音调筛选宝宝单字名。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM7 8h10M12 8v9M10 17h4"/></svg></div>
+          <strong>nameSelector</strong>
+          <span>Filter single-character given names by surname and tone.</span>
+          <i aria-hidden="true">Life　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="life">
+        <a class="card" href="/gua/?ref=ok9981.com" data-aliases="变卦 六十四卦与变卦演算。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18M3 9h7m4 0h7M3 13h18M3 17h7m4 0h7M3 21h18"/></svg></div>
+          <strong>CyberGua</strong>
+          <span>Explore the 64 hexagrams and how changing lines affect a reading.</span>
+          <i aria-hidden="true">Life　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="web">
+        <a class="card" href="/codecraft/?ref=ok9981.com" data-aliases="小白建站 从 0 到 1 搭建网站。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M7 6.5h.1M8 12l3 2-3 2M14 16h3"/></svg></div>
+          <strong>The Code Craft</strong>
+          <span>Follow a beginner’s guide to building your first website.</span>
+          <i aria-hidden="true">Web　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s2" data-category="read">
+        <a class="card" href="https://news.ok9981.com/?ref=ok9981.com" data-aliases="每日资讯简报 每天 3 分钟了解热点。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 20h14q2 0 2-2V8h-4M17 18V4H3v14q0 2 2 2M6 8h8M6 12h3v4H6zM12 12h2M12 16h2"/></svg></div>
+          <strong>Daily Brief</strong>
+          <span>Catch up on the day’s headlines in three minutes.</span>
+          <i aria-hidden="true">Read　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      <div class="tile s6" data-category="create">
+        <a class="card" href="https://huggingface.co/spaces/sinai2025/video-splitter?ref=ok9981.com" data-aliases="Video-splitter 在线切分视频，提取需要的片段。" target="_blank" rel="noopener noreferrer">
+          <div class="art"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h18v11H3zM3 9 2 5l18-3 1 4-18 3ZM8 4l3 3M14 3l3 3M10 12l5 2.5-5 2.5z"/></svg></div>
+          <strong>Video Splitter</strong>
+          <span>Cut a video into shorter clips on Hugging Face Spaces.</span>
+          <i aria-hidden="true">Create　↗</i>
+        </a>
+        <button class="star" hidden aria-pressed="false">☆</button>
+      </div>
+      </nav>
+      <div id="empty" hidden>No matching tools. <button>Reset filters</button></div>
+      <footer class="bottom"><a href="/codecraft/">Website building guide</a><span>© <time>2027</time> Smart Portal</span></footer>
     </main>
-
-    <div class="error-message" id="errorMessage">
-        网络连接出现问题，请检查您的网络设置后重试。
-    </div>
-
-    <footer>
-        © <span id="currentYear">2026</span> Smart Portal. All rights reserved.
-    </footer>
-
-    <!-- External JS -->
-    <script src="js/script.js"></script>
+  </div>
 </body>
-
 </html>

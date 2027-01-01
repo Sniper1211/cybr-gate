@@ -1,53 +1,33 @@
-# Smart Portal | 智能入口
+# Smart Portal · cybr-gate
 
-一个现代化的导航页面，提供快速访问各种Web服务的智能入口。
+静态工具目录。英文首页 `/`，中文首页 `/zh/`。小白建站阅读器有两种界面，嵌入的教程仍是中文。
 
-## 特性
+## 修改与预览
 
-- 🎨 现代化的渐变设计和毛玻璃效果
-- 📱 完全响应式设计，支持各种设备
-- ⚡ 快速加载和预加载优化
-- ♿ 无障碍访问支持
-- ⌨️ 键盘快捷键支持 (Alt + 1-6)
-- 🔍 SEO优化和社交媒体分享支持
+- `tools.csv`：按展示和快捷键顺序维护工具。span 为桌面六列网格占用的列数（2、3、4、6），图标路径见 `icons.json`，分类和首页双语文案见 `templates/home.json`。含逗号的字段用双引号包裹。
+- `页面清单.csv`：维护路由、语言配对与页面元数据。`templates/` 为模板。
+- HTML 已提交为静态产物，勿直接编辑。Python 3.9+，无需安装依赖。
 
-## 包含的服务
+```sh
+python3 build.py
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-- **Web3观察** - 区块链和Web3相关资讯
-- **小游戏** - 休闲娱乐游戏平台
-- **取名** - 智能取名工具
-- **小白建站** - 建站教程和资源
-- **建站工具** - 独立开发者建站工具集
-- **图标生成** - 一键生成各种小尺寸网站图标
+打开 http://127.0.0.1:8000/ 。本地文件服务器不执行 Vercel 的代理、深层重写和自定义 404。部署整个目录时保留 vercel.json。
 
-## 技术特点
+更新页面清单后，在本机同步站点地图并检查：
 
-- 纯HTML/CSS/JavaScript实现
-- 使用CSS Grid布局
-- 支持深色主题
-- 渐进式Web应用特性
-- 错误处理和加载状态
+```sh
+S=../SEO-Playbook/05_工具脚本
+python3 "$S/gen_sitemap_llms.py" --csv 页面清单.csv --base https://www.ok9981.com --brand "Smart Portal" --out .
+python3 "$S/audit_local.py" --dir . --out /tmp/portal-audit
+git diff --check
+```
 
-## 快捷键
+## 回归清单
 
-- `Alt + 1` - Web3观察
-- `Alt + 2` - 小游戏
-- `Alt + 3` - 取名
-- `Alt + 4` - 小白建站
-- `Alt + 5` - 建站工具
-- `Alt + 6` - 图标生成
-
-## 浏览器支持
-
-- Chrome 60+
-- Firefox 55+
-- Safari 12+
-- Edge 79+
-
-## 部署
-
-直接将 `index.html` 文件部署到任何静态文件服务器即可。
-
-## 许可证
-
-© 2025 Smart Portal. All rights reserved.
+1. 禁用 JS，两种语言仍各有 13 个链接。
+2. `/` 聚焦，搜索「宝宝」，Alt+1 打开 nameSelector。Esc 清空；无结果时可点击清空。
+3. 点击星标后切换语言，在收藏中核对同一工具；收藏保存在当前浏览器。访问两种首页后离线刷新，目录保留，出现离线提示。第三方工具不提供离线保证。
+4. 在 Vercel 预览验证 `/name/`、`/nameSelector/`、`/gua/` 代理，及 `/codecraft/` 的参数、片段转发。
+5. 发布前保存当前部署 ID，回退时切回上一个部署并重新联网刷新。

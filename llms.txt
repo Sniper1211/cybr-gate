@@ -1,0 +1,10 @@
+# Smart Portal
+
+> Search Smart Portal for website builders, Chinese name tools, focus exercises and quick games. Open a tool in a new tab or browse by topic.
+
+## Pages
+
+- [Online Tools Directory | Smart Portal](https://www.ok9981.com/): Search Smart Portal for website builders, Chinese name tools, focus exercises and quick games. Open a tool in a new tab or browse by topic.
+- [在线工具导航与实用网站精选 | Smart Portal](https://www.ok9981.com/zh/): 想给宝宝取名、制作网站图标，还是用舒尔特方格练习专注力？在 Smart Portal 按用途筛选常用网站，输入中文或英文关键词快速找到工具，点击卡片即可在新标签页打开。
+- [Website Building Guide for Beginners | The Code Craft](https://www.ok9981.com/codecraft/): Open The Code Craft’s Chinese website building guide in Smart Portal. Read in the embedded viewer or switch to the original site in a new tab.
+- [小白建站教程入口 | The Code Craft](https://www.ok9981.com/zh/codecraft/): 第一次做网站，不知道从哪里开始？在 Smart Portal 内直接阅读小白建站的中文教程，也可以在新标签页独立打开原站，保留当前章节的路径和定位，方便边读边操作。

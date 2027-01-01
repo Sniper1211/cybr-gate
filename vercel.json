@@ -23,6 +23,10 @@
   ],
   "rewrites": [
     {
+      "source": "/zh/codecraft/:path*",
+      "destination": "/zh/codecraft/index.html"
+    },
+    {
       "source": "/codecraft/:path*",
       "destination": "/codecraft/index.html"
     },

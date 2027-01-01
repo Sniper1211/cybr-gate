@@ -1,42 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Code Craft</title>
-    <style>
-      html,
-      body {
-        height: 100%;
-        margin: 0;
-        background: #0b1020;
-      }
-
-      iframe {
-        width: 100%;
-        height: 100%;
-        border: 0;
-        display: block;
-        background: #ffffff;
-      }
-    </style>
-  </head>
-  <body>
-    <iframe id="codecraft" src="https://thecodecraft-sepia.vercel.app/" allowfullscreen></iframe>
-    <script>
-      const currentUrl = new URL(window.location.href);
-      const iframe = document.getElementById('codecraft');
-      const target = new URL('https://thecodecraft-sepia.vercel.app/');
-
-      const prefix = '/codecraft';
-      const path = currentUrl.pathname.startsWith(prefix)
-        ? currentUrl.pathname.slice(prefix.length) || '/'
-        : '/';
-
-      target.pathname = path;
-      target.search = currentUrl.search;
-      target.hash = currentUrl.hash;
-      iframe.src = target.toString();
-    </script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Building Guide for Beginners | The Code Craft</title>
+  <meta name="description" content="Open The Code Craft’s Chinese website building guide in Smart Portal. Read in the embedded viewer or switch to the original site in a new tab.">
+  <link rel="canonical" href="https://www.ok9981.com/codecraft/">
+  <link rel="alternate" hreflang="en" href="https://www.ok9981.com/codecraft/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.ok9981.com/zh/codecraft/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ok9981.com/codecraft/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Website Building Guide for Beginners | The Code Craft">
+  <meta property="og:description" content="Open The Code Craft’s Chinese website building guide in Smart Portal. Read in the embedded viewer or switch to the original site in a new tab.">
+  <meta property="og:url" content="https://www.ok9981.com/codecraft/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Website Building Guide for Beginners | The Code Craft", "description": "Open The Code Craft’s Chinese website building guide in Smart Portal. Read in the embedded viewer or switch to the original site in a new tab.", "url": "https://www.ok9981.com/codecraft/", "inLanguage": "en"}</script>
+  <link rel="icon" href="/assets/icon-192.svg">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/style.css">
+  <script defer src="/js/codecraft.js"></script>
+</head>
+<body class="codecraft">
+  <header>
+    <a class="brand" href="/"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 32V17a14 14 0 0 1 28 0v15M11 32V17a7 7 0 0 1 14 0v15M18 32V17"/></svg>Smart Portal</a>
+    <nav><a lang="en" href="/codecraft/">EN</a> <a lang="zh-CN" href="/zh/codecraft/">中文</a></nav>
+  </header>
+  <main>
+    <h1>The Code Craft · Build your first site</h1>
+    <p>This guide is in Chinese. If the viewer is blank, <a id="original" href="https://thecodecraft-sepia.vercel.app/" target="_blank" rel="noopener noreferrer">open the guide directly ↗</a></p>
+    <iframe title="The Code Craft tutorials" allowfullscreen></iframe>
+  </main>
+</body>
 </html>

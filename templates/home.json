@@ -1,0 +1,68 @@
+{
+  "categories": [
+    {
+      "key": "all",
+      "path": "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z",
+      "en": "All",
+      "zh": "全部"
+    },
+    {
+      "key": "life",
+      "path": "M3 10l9-7 9 7v11H3zM9 21v-7h6v7",
+      "en": "Life",
+      "zh": "生活"
+    },
+    {
+      "key": "web",
+      "path": "M3 4h18v16H3zM3 9h18M7 6.5h1",
+      "en": "Web",
+      "zh": "建站"
+    },
+    {
+      "key": "create",
+      "path": "M4 16 17 3l4 4-13 13-5 1zM14 6l4 4",
+      "en": "Create",
+      "zh": "创作"
+    },
+    {
+      "key": "read",
+      "path": "M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 0-5-2-10 0zM12 6v14",
+      "en": "Read",
+      "zh": "阅读"
+    },
+    {
+      "key": "play",
+      "path": "M5 6h14l3 13-6-3H8l-6 3zM6 11h4M8 9v4M15 12h.1M18 10h.1",
+      "en": "Play",
+      "zh": "休闲"
+    },
+    {
+      "key": "saved",
+      "path": "M4 3h16v18l-8-5-8 5z",
+      "en": "Saved",
+      "zh": "收藏"
+    }
+  ],
+  "en": {
+    "heading": "Toolbox!",
+    "categories": "Categories",
+    "search": "Search by name or task",
+    "all": "All tools",
+    "offline": "Offline. Links may need a connection.",
+    "storage": "Storage unavailable. Saved tools will reset on reload.",
+    "empty": "No matching tools.",
+    "reset": "Reset filters",
+    "tutorial": "Website building guide"
+  },
+  "zh": {
+    "heading": "工具集合！",
+    "categories": "工具类别",
+    "search": "搜索名称或用途",
+    "all": "全部工具",
+    "offline": "当前处于离线状态，部分链接可能无法打开。",
+    "storage": "浏览器不允许保存，收藏仅本页有效。",
+    "empty": "没有匹配的工具。",
+    "reset": "重置筛选",
+    "tutorial": "小白建站教程"
+  }
+}
