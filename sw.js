@@ -1,4 +1,4 @@
-const CACHE = "smart-portal-v4";
+const CACHE = "smart-portal-v5";
 const assets = new Set([
   "/", "/zh/", "/css/home.css", "/js/script.js", "/manifest.json",
   "/assets/icon-192.svg", "/assets/icon-512.svg",

@@ -21,7 +21,8 @@ def render(name, **values):
 
 
 def card(item, lang, guide, labels):
-    url = urlsplit(guide if item["url"] == "/codecraft/" else item["url"])
+    target = item["url_zh"] if lang == "zh" and item.get("url_zh") else item["url"]
+    url = urlsplit(guide if target == "/codecraft/" else target)
     query = dict(parse_qsl(url.query, keep_blank_values=True), ref="ok9981.com")
     href = urlunsplit(url._replace(query=urlencode(query)))
     other = "en" if lang == "zh" else "zh"

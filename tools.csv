@@ -1,4 +1,4 @@
-url,icon,en,description_en,zh,description_zh,category,span
+url,icon,en,description_en,zh,description_zh,category,span,url_zh
 https://icon.ok9981.com/,layers,IconCut,Prepare icons for apps and websites in multiple sizes.,图标生成,一键生成 App / Web 图标。,web,4
 https://indie.ok9981.com/,kit,Indie Starter,Browse resources for launching and running a website.,建站工具,精选建站与运营工具集合。,web,2
 https://name.ok9981.com/,spark,Name Generator,Get ideas for a new Chinese name.,取名,快速生成好名字。,life,2
@@ -12,3 +12,4 @@ https://game.ok9981.com,game,Arcade,Play short browser games inspired by arcade 
 /codecraft/,browser,The Code Craft,Follow a beginner’s guide to building your first website.,小白建站,从 0 到 1 搭建网站。,web,2
 https://news.ok9981.com/,news,Daily Brief,Catch up on the day’s headlines in three minutes.,每日资讯简报,每天 3 分钟了解热点。,read,2
 https://huggingface.co/spaces/sinai2025/video-splitter,movie,Video Splitter,Cut a video into shorter clips on Hugging Face Spaces.,Video-splitter,在线切分视频，提取需要的片段。,create,6
+https://screen.ok9981.com/,screen,White Screen Toolkit,"Use a white screen for fill light, test a monitor for dead pixels, run focus timers and export solid-color PNGs.",白屏工具箱,白屏补光、坏点检测、专注计时与纯色壁纸导出，即开即用。,web,2,https://screen.ok9981.com/zh
